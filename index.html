@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>[Bài tập] Chuyển đổi giữa feet và meters</title>
+</head>
+<body>
+
+
+<script>
+    function foottometer(foot) {
+        return foot * 0.305;
+    }
+    function metertofoot(meter) {
+        return meter * 3.279;
+    }
+
+    //dưới là AI viết cho đẹp
+    // Vẽ tiêu đề bảng
+    document.write("<table border='1' style='border-collapse: collapse; text-align: center; width: 400px;'>");
+    document.write("<tr><th>Feet</th><th>Meters</th><th>|</th><th>Meters</th><th>Feet</th></tr>");
+
+    // Vòng lặp đơn giản
+    for (let i = 1; i <= 10; i++) {
+        let f = i;             // Giá trị Feet: 1, 2, 3...
+        let m = i * 5 + 15;    // Giá trị Meter mẫu: 20, 25, 30... (để số to dễ nhìn)
+
+        document.write("<tr>");
+        document.write("<td>" + f + ".0</td>");
+        document.write("<td>" + foottometer(f).toFixed(3) + "</td>");
+        document.write("<td style='background:#eee'></td>"); // Cột ngăn cách
+        document.write("<td>" + m + ".0</td>");
+        document.write("<td>" + metertofoot(m).toFixed(3) + "</td>");
+        document.write("</tr>");
+    }
+
+    document.write("</table>");
+</script>
+
+</body>
+</html>
